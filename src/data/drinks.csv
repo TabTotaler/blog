@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"stone-tropic-of-thunder-lager","Tropic of Thunder Lager","Stone","beer_standard","5.8","354.9","can","175","curated","1",""
 "stone-buenaveza-salt-lime-lager","Buenaveza Salt & Lime Lager","Stone","beer_standard","4.7","354.9","can","145","curated","1",""
 "stone-levitation-amber-ale","Levitation Amber Ale","Stone","beer_standard","4.4","354.9","can","138","curated","1",""
 "stone-arrogant-bastard-ale","Arrogant Bastard Ale","Stone","beer_standard","7.2","354.9","can","215","curated","1",""
@@ -1069,3 +1068,4 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "new-belgium-fat-tire-amber-ale","Fat Tire Amber Ale","New Belgium","beer_standard","5.2","354.9","can","160","curated","1",""
 "vodka-lemonade","Vodka Lemonade","","well_drink","8.0","221.8","cocktail","171","curated","1",""
 "oskar-blues-mas-lima-lime-lager","Mas Lima Lime Lager","Oskar Blues","beer_standard","4.2","354.9","can","128","curated","1",""
+"stone-tropic-of-thunder-lager","Tropic of Thunder Lager","Stone","beer_standard","5.8","354.9","can","175","curated","1",""
