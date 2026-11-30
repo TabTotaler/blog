@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"stone-buenaveza-salt-lime-lager","Buenaveza Salt & Lime Lager","Stone","beer_standard","4.7","354.9","can","145","curated","1",""
 "stone-levitation-amber-ale","Levitation Amber Ale","Stone","beer_standard","4.4","354.9","can","138","curated","1",""
 "stone-arrogant-bastard-ale","Arrogant Bastard Ale","Stone","beer_standard","7.2","354.9","can","215","curated","1",""
 "new-belgium-krusovice-bohemian-lager","Krusovice Bohemian Lager","New Belgium","beer_standard","5.0","354.9","can","150","curated","1",""
@@ -662,7 +661,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "off-73114833","Somersby Apple Cider 4.5%","Somersby","cider","3.6","330.0","can","198","openfoodfacts","1","73114833"
 "off-42400905","Somersby Cider - Blackberry","Somersby","cider","4.5","330.0","can","214","openfoodfacts","1","42400905"
 "off-5035766049463","Cider","Strongbow","cider","4.5","440.0","can","163","openfoodfacts","1","5035766049463"
-"off-5020628003318","Thatchers gold cider","Thatchers","cider","4.8","440.0","can","207","openfoodfacts","1","5020628003318"
 "off-3256225426812","Cidre framboise Les Festifs 2,5° bouteille verre 75cl","U","cider","2.5","750.0","bottle","750","openfoodfacts","1","3256225426812"
 "off-5014201655414","Henry Westons Vintage Cider 500ml","Weston’s","cider","1.64","500.0","can","275","openfoodfacts","1","5014201655414"
 "off-7350136990274","Peach, Mango & Lime Cider","Älska","cider","3.4","330.0","can","165","openfoodfacts","1","7350136990274"
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "vodka-lemonade","Vodka Lemonade","","well_drink","8.0","221.8","cocktail","171","curated","1",""
 "oskar-blues-mas-lima-lime-lager","Mas Lima Lime Lager","Oskar Blues","beer_standard","4.2","354.9","can","128","curated","1",""
 "stone-tropic-of-thunder-lager","Tropic of Thunder Lager","Stone","beer_standard","5.8","354.9","can","175","curated","1",""
+"off-5020628003318","Thatchers gold cider","Thatchers","cider","4.8","440.0","can","207","openfoodfacts","1","5020628003318"
+"stone-buenaveza-salt-lime-lager","Buenaveza Salt & Lime Lager","Stone","beer_standard","4.7","354.9","can","145","curated","1",""
