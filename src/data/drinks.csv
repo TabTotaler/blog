@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"stone-levitation-amber-ale","Levitation Amber Ale","Stone","beer_standard","4.4","354.9","can","138","curated","1",""
 "stone-arrogant-bastard-ale","Arrogant Bastard Ale","Stone","beer_standard","7.2","354.9","can","215","curated","1",""
 "new-belgium-krusovice-bohemian-lager","Krusovice Bohemian Lager","New Belgium","beer_standard","5.0","354.9","can","150","curated","1",""
 "wheat-belgian-4-oz-flight-pour","Wheat / Belgian — 4 oz flight pour","","beer_wheat","5.4","118.3","flight","47","curated","1",""
@@ -563,7 +562,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "adios-motherf-er","Adios Motherf***er","","cocktail_popular","12.0","221.8","cocktail","243","curated","1",""
 "blue-motorcycle","Blue Motorcycle","","cocktail_popular","13.8","192.2","cocktail","230","curated","1",""
 "tokyo-tea","Tokyo Tea","","cocktail_popular","13.8","192.2","cocktail","233","curated","1",""
-"zombie-punch","Zombie Punch","","cocktail_popular","20.5","170.0","cocktail","259","curated","1",""
 "airmail","Airmail","","cocktail_popular","18.7","133.1","cocktail","181","curated","1",""
 "old-cuban","Old Cuban","","cocktail_popular","17.7","140.5","cocktail","172","curated","1",""
 "vegas-bomb","Vegas Bomb","","shooter","11.0","73.9","shot","89","curated","1",""
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "stone-tropic-of-thunder-lager","Tropic of Thunder Lager","Stone","beer_standard","5.8","354.9","can","175","curated","1",""
 "off-5020628003318","Thatchers gold cider","Thatchers","cider","4.8","440.0","can","207","openfoodfacts","1","5020628003318"
 "stone-buenaveza-salt-lime-lager","Buenaveza Salt & Lime Lager","Stone","beer_standard","4.7","354.9","can","145","curated","1",""
+"zombie-punch","Zombie Punch","","cocktail_popular","20.5","170.0","cocktail","259","curated","1",""
+"stone-levitation-amber-ale","Levitation Amber Ale","Stone","beer_standard","4.4","354.9","can","138","curated","1",""
