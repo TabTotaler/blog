@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"wheat-belgian-4-oz-flight-pour","Wheat / Belgian — 4 oz flight pour","","beer_wheat","5.4","118.3","flight","47","curated","1",""
 "blue-moon-belgian-white","Belgian White","Blue Moon","beer_wheat","5.4","354.9","can","168","curated","1",""
 "shock-top-belgian-white","Belgian White","Shock Top","beer_wheat","5.5","354.9","can","140","curated","1",""
 "hoegaarden","Hoegaarden","","beer_wheat","5.1","354.9","can","167","curated","1",""
@@ -250,7 +249,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "daiquiri","Daiquiri","","cocktail_classic","20.0","118.3","cocktail","180","curated","1",""
 "whiskey-sour","Whiskey Sour","","cocktail_classic","18.0","118.3","cocktail","175","curated","1",""
 "sidecar","Sidecar","","cocktail_classic","20.0","118.3","cocktail","157","curated","1",""
-"between-the-sheets","Between the Sheets","","cocktail_classic","22.0","118.3","cocktail","173","curated","1",""
 "amaretto-sour","Amaretto Sour","","cocktail_classic","20.0","118.3","cocktail","157","curated","1",""
 "margarita","Margarita","","cocktail_popular","15.0","118.3","cocktail","165","curated","1",""
 "mojito","Mojito","","cocktail_popular","12.0","147.9","cocktail","168","curated","1",""
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "stone-levitation-amber-ale","Levitation Amber Ale","Stone","beer_standard","4.4","354.9","can","138","curated","1",""
 "stone-arrogant-bastard-ale","Arrogant Bastard Ale","Stone","beer_standard","7.2","354.9","can","215","curated","1",""
 "new-belgium-krusovice-bohemian-lager","Krusovice Bohemian Lager","New Belgium","beer_standard","5.0","354.9","can","150","curated","1",""
+"between-the-sheets","Between the Sheets","","cocktail_classic","22.0","118.3","cocktail","173","curated","1",""
+"wheat-belgian-4-oz-flight-pour","Wheat / Belgian — 4 oz flight pour","","beer_wheat","5.4","118.3","flight","47","curated","1",""
