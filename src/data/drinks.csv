@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"shock-top-belgian-white","Belgian White","Shock Top","beer_wheat","5.5","354.9","can","140","curated","1",""
 "hoegaarden","Hoegaarden","","beer_wheat","5.1","354.9","can","167","curated","1",""
 "allagash-white","White","Allagash","beer_wheat","5.1","354.9","can","145","curated","1",""
 "weihenstephaner-hefeweizen","Hefeweizen","Weihenstephaner","beer_wheat","5.0","354.9","can","180","curated","1",""
@@ -1069,3 +1068,4 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "between-the-sheets","Between the Sheets","","cocktail_classic","22.0","118.3","cocktail","173","curated","1",""
 "wheat-belgian-4-oz-flight-pour","Wheat / Belgian — 4 oz flight pour","","beer_wheat","5.4","118.3","flight","47","curated","1",""
 "blue-moon-belgian-white","Belgian White","Blue Moon","beer_wheat","5.4","354.9","can","168","curated","1",""
+"shock-top-belgian-white","Belgian White","Shock Top","beer_wheat","5.5","354.9","can","140","curated","1",""
