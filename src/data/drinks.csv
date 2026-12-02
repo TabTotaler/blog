@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"stone-arrogant-bastard-ale","Arrogant Bastard Ale","Stone","beer_standard","7.2","354.9","can","215","curated","1",""
 "new-belgium-krusovice-bohemian-lager","Krusovice Bohemian Lager","New Belgium","beer_standard","5.0","354.9","can","150","curated","1",""
 "wheat-belgian-4-oz-flight-pour","Wheat / Belgian — 4 oz flight pour","","beer_wheat","5.4","118.3","flight","47","curated","1",""
 "blue-moon-belgian-white","Belgian White","Blue Moon","beer_wheat","5.4","354.9","can","168","curated","1",""
@@ -1069,3 +1068,4 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "stone-buenaveza-salt-lime-lager","Buenaveza Salt & Lime Lager","Stone","beer_standard","4.7","354.9","can","145","curated","1",""
 "zombie-punch","Zombie Punch","","cocktail_popular","20.5","170.0","cocktail","259","curated","1",""
 "stone-levitation-amber-ale","Levitation Amber Ale","Stone","beer_standard","4.4","354.9","can","138","curated","1",""
+"stone-arrogant-bastard-ale","Arrogant Bastard Ale","Stone","beer_standard","7.2","354.9","can","215","curated","1",""
