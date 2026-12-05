@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"weihenstephaner-hefeweizen","Hefeweizen","Weihenstephaner","beer_wheat","5.0","354.9","can","180","curated","1",""
 "paulaner-hefeweizen","Hefeweizen","Paulaner","beer_wheat","5.4","354.9","can","197","curated","1",""
 "duvel","Duvel","","beer_wheat","6.0","331.2","can","137","curated","1",""
 "wittekerke","Wittekerke","","beer_wheat","5.0","354.9","can","118","curated","1",""
@@ -890,7 +889,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "off-54085190","Tongerlo Lux Blond","Haacht","beer_standard","6.0","330.0","can","175","openfoodfacts","1","54085190"
 "off-3119780259045","6 pack 33 cl Heineken","Heineken","beer_standard","5.0","330.0","can","139","openfoodfacts","1","3119780259045"
 "off-5942105000941","Heineken Pure Malt Lager","Heineken","beer_standard","5.0","500.0","can","210","openfoodfacts","1","5942105000941"
-"off-3830001710991","Lasko","Heineken","beer_standard","4.9","500.0","can","200","openfoodfacts","1","3830001710991"
 "off-4000732001463","MaiBock","Hochdorfer","beer_standard","7.5","1980.0","bottle","1109","openfoodfacts","1","4000732001463"
 "off-4101010007389","Edel Würzig (4.9%)","Holsten","beer_standard","4.9","330.0","can","129","openfoodfacts","1","4101010007389"
 "off-3080216054841","Kronenbourg 25 cl Kronenbourg Pur Malt 0.4 DEGRE ALCOOL","KRONENBOURG","beer_standard","0.4","250.0","can","70","openfoodfacts","1","3080216054841"
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "harpoon-ipa","IPA","Harpoon","beer_ipa","6.5","354.9","can","159","curated","1",""
 "hoegaarden","Hoegaarden","","beer_wheat","5.1","354.9","can","167","curated","1",""
 "allagash-white","White","Allagash","beer_wheat","5.1","354.9","can","145","curated","1",""
+"off-3830001710991","Lasko","Heineken","beer_standard","4.9","500.0","can","200","openfoodfacts","1","3830001710991"
+"weihenstephaner-hefeweizen","Hefeweizen","Weihenstephaner","beer_wheat","5.0","354.9","can","180","curated","1",""
