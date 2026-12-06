@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"paulaner-hefeweizen","Hefeweizen","Paulaner","beer_wheat","5.4","354.9","can","197","curated","1",""
 "duvel","Duvel","","beer_wheat","6.0","331.2","can","137","curated","1",""
 "wittekerke","Wittekerke","","beer_wheat","5.0","354.9","can","118","curated","1",""
 "sierra-nevada-kellerweis-hefeweizen","Kellerweis Hefeweizen","Sierra Nevada","beer_wheat","4.8","354.9","can","155","curated","1",""
@@ -1069,3 +1068,4 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "allagash-white","White","Allagash","beer_wheat","5.1","354.9","can","145","curated","1",""
 "off-3830001710991","Lasko","Heineken","beer_standard","4.9","500.0","can","200","openfoodfacts","1","3830001710991"
 "weihenstephaner-hefeweizen","Hefeweizen","Weihenstephaner","beer_wheat","5.0","354.9","can","180","curated","1",""
+"paulaner-hefeweizen","Hefeweizen","Paulaner","beer_wheat","5.4","354.9","can","197","curated","1",""
