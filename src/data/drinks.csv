@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"sierra-nevada-kellerweis-hefeweizen","Kellerweis Hefeweizen","Sierra Nevada","beer_wheat","4.8","354.9","can","155","curated","1",""
 "new-belgium-trippel-belgian-style-ale","Trippel Belgian Style Ale","New Belgium","beer_wheat","7.8","354.9","can","220","curated","1",""
 "ipa-pale-ale-4-oz-flight-pour","IPA / Pale Ale — 4 oz flight pour","","beer_ipa","6.5","118.3","flight","56","curated","1",""
 "sierra-nevada-pale-ale","Pale Ale","Sierra Nevada","beer_ipa","5.0","354.9","can","175","curated","1",""
@@ -549,7 +548,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "adios-motherf-er","Adios Motherf***er","","cocktail_popular","12.0","221.8","cocktail","243","curated","1",""
 "blue-motorcycle","Blue Motorcycle","","cocktail_popular","13.8","192.2","cocktail","230","curated","1",""
 "tokyo-tea","Tokyo Tea","","cocktail_popular","13.8","192.2","cocktail","233","curated","1",""
-"airmail","Airmail","","cocktail_popular","18.7","133.1","cocktail","181","curated","1",""
 "old-cuban","Old Cuban","","cocktail_popular","17.7","140.5","cocktail","172","curated","1",""
 "vegas-bomb","Vegas Bomb","","shooter","11.0","73.9","shot","89","curated","1",""
 "irish-car-bomb","Irish Car Bomb","","shooter","9.1","221.8","shot","224","curated","1",""
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "paulaner-hefeweizen","Hefeweizen","Paulaner","beer_wheat","5.4","354.9","can","197","curated","1",""
 "duvel","Duvel","","beer_wheat","6.0","331.2","can","137","curated","1",""
 "wittekerke","Wittekerke","","beer_wheat","5.0","354.9","can","118","curated","1",""
+"airmail","Airmail","","cocktail_popular","18.7","133.1","cocktail","181","curated","1",""
+"sierra-nevada-kellerweis-hefeweizen","Kellerweis Hefeweizen","Sierra Nevada","beer_wheat","4.8","354.9","can","155","curated","1",""
