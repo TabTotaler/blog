@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"founders-all-day-ipa","All Day IPA","Founders","beer_ipa","4.7","354.9","can","147","curated","1",""
 "bell-s-two-hearted-ale","Two Hearted Ale","Bell's","beer_ipa","7.2","354.9","can","195","curated","1",""
 "new-belgium-voodoo-ranger-ipa","Voodoo Ranger IPA","New Belgium","beer_ipa","7.5","354.9","can","184","curated","1",""
 "dogfish-head-90-min-ipa","90 Min IPA","Dogfish Head","beer_ipa","8.0","354.9","can","196","curated","1",""
@@ -340,7 +339,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "tequila-sunrise-shooter","Tequila Sunrise Shooter","","shooter","40.0","44.4","shot","99","curated","1",""
 "mind-eraser","Mind Eraser","","shooter","35.0","44.4","shot","103","curated","1",""
 "green-tea-shot","Green Tea Shot","","shooter","30.0","44.4","shot","81","curated","1",""
-"baby-guinness","Baby Guinness","","shooter","25.0","59.1","shot","98","curated","1",""
 "three-wise-men","Three-Wise Men","","shooter","40.0","44.4","shot","118","curated","1",""
 "washington-apple-shot","Washington Apple Shot","","shooter","33.0","44.4","shot","89","curated","1",""
 "woo-woo-shot","Woo Woo Shot","","shooter","25.0","44.4","shot","67","curated","1",""
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "dogfish-head-60-min-ipa","60 Min IPA","Dogfish Head","beer_ipa","6.0","354.9","can","147","curated","1",""
 "stone-ipa","IPA","Stone","beer_ipa","6.9","354.9","can","196","curated","1",""
 "lagunitas-ipa","IPA","Lagunitas","beer_ipa","7.0","354.9","can","191","curated","1",""
+"baby-guinness","Baby Guinness","","shooter","25.0","59.1","shot","98","curated","1",""
+"founders-all-day-ipa","All Day IPA","Founders","beer_ipa","4.7","354.9","can","147","curated","1",""
