@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"new-belgium-voodoo-ranger-ipa","Voodoo Ranger IPA","New Belgium","beer_ipa","7.5","354.9","can","184","curated","1",""
 "dogfish-head-90-min-ipa","90 Min IPA","Dogfish Head","beer_ipa","8.0","354.9","can","196","curated","1",""
 "double-imperial-ipa-typical","Double/Imperial IPA — Typical","","beer_ipa","8.5","354.9","can","208","curated","1",""
 "sierra-nevada-hazy-little-thing-ipa","Hazy Little Thing IPA","Sierra Nevada","beer_ipa","6.7","354.9","can","200","curated","1",""
@@ -791,7 +790,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "off-41057759","Sternburg Export","Sternburg","beer_standard","5.2","500.0","can","210","openfoodfacts","1","41057759"
 "off-0048000246004","Asahi","Super Dry","beer_standard","5.0","330.0","can","132","openfoodfacts","1","0048000246004"
 "off-5740700999833","Tuborg Tuborg Classic","Tuborg","beer_standard","4.6","330.0","can","129","openfoodfacts","1","5740700999833"
-"off-5901359062013","Bier &quot;Tyskie Gronie&quot;","Tyskie","beer_standard","5.2","500.0","can","215","openfoodfacts","1","5901359062013"
 "off-41058145","Ur-Krostitzer Pilsner","Ur-Krostitzer","beer_standard","4.9","500.0","can","200","openfoodfacts","1","41058145"
 "off-4005249000565","Pilsener","Veltins","beer_standard","4.8","500.0","can","40","openfoodfacts","1","4005249000565"
 "off-5412343201337","WESTMALLE trappist tripel9,5%vol","WESTMALLE","beer_standard","9.5","330.0","can","257","openfoodfacts","1","5412343201337"
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "baby-guinness","Baby Guinness","","shooter","25.0","59.1","shot","98","curated","1",""
 "founders-all-day-ipa","All Day IPA","Founders","beer_ipa","4.7","354.9","can","147","curated","1",""
 "bell-s-two-hearted-ale","Two Hearted Ale","Bell's","beer_ipa","7.2","354.9","can","195","curated","1",""
+"off-5901359062013","Bier &quot;Tyskie Gronie&quot;","Tyskie","beer_standard","5.2","500.0","can","215","openfoodfacts","1","5901359062013"
+"new-belgium-voodoo-ranger-ipa","Voodoo Ranger IPA","New Belgium","beer_ipa","7.5","354.9","can","184","curated","1",""
