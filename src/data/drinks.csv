@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"dogfish-head-90-min-ipa","90 Min IPA","Dogfish Head","beer_ipa","8.0","354.9","can","196","curated","1",""
 "double-imperial-ipa-typical","Double/Imperial IPA — Typical","","beer_ipa","8.5","354.9","can","208","curated","1",""
 "sierra-nevada-hazy-little-thing-ipa","Hazy Little Thing IPA","Sierra Nevada","beer_ipa","6.7","354.9","can","200","curated","1",""
 "sierra-nevada-celebration-ipa","Celebration IPA","Sierra Nevada","beer_ipa","6.8","354.9","can","195","curated","1",""
@@ -988,7 +987,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "off-80272670","Tavernello bianco","Cantine Caviro","wine_white","10.5","250.0","can","79","openfoodfacts","1","80272670"
 "off-8480010111255","Vino blanco","Eroski","wine_white","11.0","1000.0","bottle","66","openfoodfacts","1","8480010111255"
 "off-3250391236985","Sauvignon","Expert club","wine_white","12.0","375.0","can","236","openfoodfacts","1","3250391236985"
-"off-3250390167075","Bgne Aligot.blc E.club Mi","Expert-club","wine_white","12.0","750.0","bottle","14","openfoodfacts","1","3250390167075"
 "off-8410384008370","Mederaño Blanco - 2022, Spanien","Freixenet","wine_white","11.5","750.0","bottle","540","openfoodfacts","1","8410384008370"
 "off-5400141032154","Kalamundi chardonnay","KALAMUNDI","wine_white","13.0","3000.0","bottle","2010","openfoodfacts","1","5400141032154"
 "off-5998623592246","Grüner Veltliner","Villa Ilona","wine_white","12.5","750.0","bottle","555","openfoodfacts","1","5998623592246"
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "bell-s-two-hearted-ale","Two Hearted Ale","Bell's","beer_ipa","7.2","354.9","can","195","curated","1",""
 "off-5901359062013","Bier &quot;Tyskie Gronie&quot;","Tyskie","beer_standard","5.2","500.0","can","215","openfoodfacts","1","5901359062013"
 "new-belgium-voodoo-ranger-ipa","Voodoo Ranger IPA","New Belgium","beer_ipa","7.5","354.9","can","184","curated","1",""
+"off-3250390167075","Bgne Aligot.blc E.club Mi","Expert-club","wine_white","12.0","750.0","bottle","14","openfoodfacts","1","3250390167075"
+"dogfish-head-90-min-ipa","90 Min IPA","Dogfish Head","beer_ipa","8.0","354.9","can","196","curated","1",""
