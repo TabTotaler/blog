@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"sierra-nevada-celebration-ipa","Celebration IPA","Sierra Nevada","beer_ipa","6.8","354.9","can","195","curated","1",""
 "sierra-nevada-sunnyside-session-ipa","Sunnyside Session IPA","Sierra Nevada","beer_ipa","4.8","354.9","can","150","curated","1",""
 "oskar-blues-hazy-blues-hazy-ipa","Hazy Blues Hazy IPA","Oskar Blues","beer_ipa","6.5","354.9","can","190","curated","1",""
 "oskar-blues-dale-s-double-ipa","Dale's Double IPA","Oskar Blues","beer_ipa","9.0","354.9","can","255","curated","1",""
@@ -1069,3 +1068,4 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "dogfish-head-90-min-ipa","90 Min IPA","Dogfish Head","beer_ipa","8.0","354.9","can","196","curated","1",""
 "double-imperial-ipa-typical","Double/Imperial IPA — Typical","","beer_ipa","8.5","354.9","can","208","curated","1",""
 "sierra-nevada-hazy-little-thing-ipa","Hazy Little Thing IPA","Sierra Nevada","beer_ipa","6.7","354.9","can","200","curated","1",""
+"sierra-nevada-celebration-ipa","Celebration IPA","Sierra Nevada","beer_ipa","6.8","354.9","can","195","curated","1",""
