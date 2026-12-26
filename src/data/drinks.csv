@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"oskar-blues-hazy-blues-hazy-ipa","Hazy Blues Hazy IPA","Oskar Blues","beer_ipa","6.5","354.9","can","190","curated","1",""
 "oskar-blues-dale-s-double-ipa","Dale's Double IPA","Oskar Blues","beer_ipa","9.0","354.9","can","255","curated","1",""
 "new-belgium-juicy-haze-ipa","Juicy Haze IPA","New Belgium","beer_ipa","6.4","354.9","can","190","curated","1",""
 "new-belgium-rampant-imperial-ipa","Rampant Imperial IPA","New Belgium","beer_ipa","8.5","354.9","can","240","curated","1",""
@@ -831,7 +830,6 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "off-5060621160205","Lucky Saint Hazy IPA","Lucky Saint","beer_light","0.5","330.0","can","59","openfoodfacts","1","5060621160205"
 "off-3080216048338","1664 6x33cl can 1664 hd 5.5 degre alcool","1664","beer_standard","5.5","1980.0","bottle","891","openfoodfacts","1","3080216048338"
 "off-5410228282587","BIERE VICTORIA 75 CL","1695","beer_standard","8.5","750.0","bottle","152","openfoodfacts","1","5410228282587"
-"off-8714800021395","Bavaria,8.6","8.6","beer_standard","6.5","500.0","can","275","openfoodfacts","1","8714800021395"
 "off-8714800036214","Bière intense India Pale Lager","8.6","beer_standard","7.0","500.0","can","295","openfoodfacts","1","8714800036214"
 "off-5412858000067","Trappiste Rochefort 6","Abbaye notre-dame de saint-remy","beer_standard","7.5","330.0","can","3","openfoodfacts","1","5412858000067"
 "off-3119780257720","Cuvée de Noël","Affligem","beer_standard","6.2","250.0","can","182","openfoodfacts","1","3119780257720"
@@ -1069,3 +1067,5 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "sierra-nevada-hazy-little-thing-ipa","Hazy Little Thing IPA","Sierra Nevada","beer_ipa","6.7","354.9","can","200","curated","1",""
 "sierra-nevada-celebration-ipa","Celebration IPA","Sierra Nevada","beer_ipa","6.8","354.9","can","195","curated","1",""
 "sierra-nevada-sunnyside-session-ipa","Sunnyside Session IPA","Sierra Nevada","beer_ipa","4.8","354.9","can","150","curated","1",""
+"off-8714800021395","Bavaria,8.6","8.6","beer_standard","6.5","500.0","can","275","openfoodfacts","1","8714800021395"
+"oskar-blues-hazy-blues-hazy-ipa","Hazy Blues Hazy IPA","Oskar Blues","beer_ipa","6.5","354.9","can","190","curated","1",""
