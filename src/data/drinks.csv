@@ -1,5 +1,4 @@
 id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
-"oskar-blues-dale-s-double-ipa","Dale's Double IPA","Oskar Blues","beer_ipa","9.0","354.9","can","255","curated","1",""
 "new-belgium-juicy-haze-ipa","Juicy Haze IPA","New Belgium","beer_ipa","6.4","354.9","can","190","curated","1",""
 "new-belgium-rampant-imperial-ipa","Rampant Imperial IPA","New Belgium","beer_ipa","8.5","354.9","can","240","curated","1",""
 "new-belgium-accumulation-white-ipa","Accumulation White IPA","New Belgium","beer_ipa","6.2","354.9","can","185","curated","1",""
@@ -1069,3 +1068,4 @@ id,name,brand,category,abv,defaultMl,servingKind,kcal,source,version,barcodes
 "sierra-nevada-sunnyside-session-ipa","Sunnyside Session IPA","Sierra Nevada","beer_ipa","4.8","354.9","can","150","curated","1",""
 "off-8714800021395","Bavaria,8.6","8.6","beer_standard","6.5","500.0","can","275","openfoodfacts","1","8714800021395"
 "oskar-blues-hazy-blues-hazy-ipa","Hazy Blues Hazy IPA","Oskar Blues","beer_ipa","6.5","354.9","can","190","curated","1",""
+"oskar-blues-dale-s-double-ipa","Dale's Double IPA","Oskar Blues","beer_ipa","9.0","354.9","can","255","curated","1",""
